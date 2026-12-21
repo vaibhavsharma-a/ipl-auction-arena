@@ -1,0 +1,4507 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 96,
+    "bowl": 22,
+    "ovr": 96,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Chase Master",
+      "Anchor"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Jasprit Bumrah",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 28,
+    "bowl": 98,
+    "ovr": 98,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Death Bowler",
+      "Yorker King"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Rohit Sharma",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 92,
+    "bowl": 24,
+    "ovr": 92,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Powerplay Basher",
+      "Captain"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Hardik Pandya",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 88,
+    "bowl": 86,
+    "ovr": 93,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Finisher",
+      "Clutch AR"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Suryakumar Yadav",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 95,
+    "bowl": 18,
+    "ovr": 95,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "360° Striker",
+      "Middle Overs"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Rishabh Pant",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 91,
+    "bowl": 10,
+    "ovr": 91,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Explosive WK",
+      "Captain"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Shubman Gill",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 92,
+    "bowl": 16,
+    "ovr": 92,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Class Opener",
+      "Captain"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Rashid Khan",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 68,
+    "bowl": 95,
+    "ovr": 98,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Mystery Spin",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Heinrich Klaasen",
+    "role": "WK",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 95,
+    "bowl": 10,
+    "ovr": 95,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Spin Crusher",
+      "Finisher"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Pat Cummins",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 62,
+    "bowl": 91,
+    "ovr": 93,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Captain",
+      "Pace Leader"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Matheesha Pathirana",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 18,
+    "bowl": 93,
+    "ovr": 93,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Death Bowler",
+      "Slinga"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Jos Buttler",
+    "role": "WK",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 93,
+    "bowl": 10,
+    "ovr": 93,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Powerplay Basher",
+      "Big Match"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Sunil Narine",
+    "role": "AR",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 84,
+    "bowl": 93,
+    "ovr": 98,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Mystery Spin",
+      "Pinch Hitter"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Yashasvi Jaiswal",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 92,
+    "bowl": 18,
+    "ovr": 92,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Powerplay Basher",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Sanju Samson",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 90,
+    "bowl": 10,
+    "ovr": 90,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Clean Hitter",
+      "Captain"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Shreyas Iyer",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 89,
+    "bowl": 15,
+    "ovr": 89,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Spin Hitter",
+      "Captain"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "KL Rahul",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 90,
+    "bowl": 10,
+    "ovr": 90,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Anchor",
+      "Versatile WK"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Nicholas Pooran",
+    "role": "WK",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 93,
+    "bowl": 10,
+    "ovr": 93,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Six Machine",
+      "Finisher"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Travis Head",
+    "role": "BAT",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 94,
+    "bowl": 38,
+    "ovr": 95,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Powerplay Basher",
+      "Fearless"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Arshdeep Singh",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 22,
+    "bowl": 91,
+    "ovr": 91,
+    "set": "Marquee",
+    "tier": "gold",
+    "tags": [
+      "Left-Arm Pace",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Abhishek Sharma",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 91,
+    "bowl": 62,
+    "ovr": 93,
+    "set": "Capped Batters",
+    "tier": "gold",
+    "tags": [
+      "Powerplay Basher",
+      "Six Hitter"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Ruturaj Gaikwad",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 90,
+    "bowl": 15,
+    "ovr": 90,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Class Opener",
+      "Captain"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Sai Sudharsan",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 89,
+    "bowl": 14,
+    "ovr": 89,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Consistent",
+      "Anchor"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Rinku Singh",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 89,
+    "bowl": 16,
+    "ovr": 89,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Tilak Varma",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 89,
+    "bowl": 34,
+    "ovr": 89,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Middle Overs",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Rajat Patidar",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 88,
+    "bowl": 12,
+    "ovr": 88,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Spin Crusher",
+      "Captain"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Shivam Dube",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 88,
+    "bowl": 56,
+    "ovr": 90,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Spin Crusher",
+      "Six Machine"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Tristan Stubbs",
+    "role": "BAT",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 88,
+    "bowl": 35,
+    "ovr": 88,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "360° Striker"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "David Miller",
+    "role": "BAT",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 87,
+    "bowl": 12,
+    "ovr": 87,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Ice Cold"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Faf du Plessis",
+    "role": "BAT",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 14,
+    "ovr": 85,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Leader"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Jake Fraser-McGurk",
+    "role": "BAT",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 12,
+    "ovr": 85,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Explosive"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Dewald Brevis",
+    "role": "BAT",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 36,
+    "ovr": 85,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Six Hitter",
+      "Baby AB"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Shimron Hetmyer",
+    "role": "BAT",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 10,
+    "ovr": 86,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Tim David",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 87,
+    "bowl": 32,
+    "ovr": 87,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Power Hitter"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Aiden Markram",
+    "role": "BAT",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 52,
+    "ovr": 88,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Anchor",
+      "Part-Time Spin"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Harry Brook",
+    "role": "BAT",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 18,
+    "ovr": 85,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Pace Hitter",
+      "Middle Overs"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Devon Conway",
+    "role": "BAT",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 10,
+    "ovr": 86,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Class Opener",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Kane Williamson",
+    "role": "BAT",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 84,
+    "bowl": 24,
+    "ovr": 84,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Anchor",
+      "Captain"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Steve Smith",
+    "role": "BAT",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 83,
+    "bowl": 22,
+    "ovr": 83,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Anchor",
+      "Tactician"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Nitish Rana",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 84,
+    "bowl": 48,
+    "ovr": 85,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Spin Hitter",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Devdutt Padikkal",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 83,
+    "bowl": 12,
+    "ovr": 83,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Top Order",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Prithvi Shaw",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 82,
+    "bowl": 12,
+    "ovr": 82,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Attacking"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Rahul Tripathi",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 82,
+    "bowl": 14,
+    "ovr": 82,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Intent Merchant",
+      "Electric Fielder"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Ajinkya Rahane",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 83,
+    "bowl": 12,
+    "ovr": 83,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Class Batter",
+      "Captain"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Shashank Singh",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 86,
+    "bowl": 22,
+    "ovr": 86,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Nehal Wadhera",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 84,
+    "bowl": 24,
+    "ovr": 84,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Middle Overs",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Ashutosh Sharma",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 84,
+    "bowl": 18,
+    "ovr": 84,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Six Hitter"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Angkrish Raghuvanshi",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 82,
+    "bowl": 18,
+    "ovr": 82,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Rising Star",
+      "Top Order"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Vaibhav Sooryavanshi",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 83,
+    "bowl": 15,
+    "ovr": 83,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Wonderkid",
+      "Fearless"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Ayush Mhatre",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 81,
+    "bowl": 15,
+    "ovr": 81,
+    "set": "Capped Batters",
+    "tier": "bronze",
+    "tags": [
+      "Rising Star",
+      "Opener"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Priyansh Arya",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 82,
+    "bowl": 15,
+    "ovr": 82,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Shahrukh Khan",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 82,
+    "bowl": 35,
+    "ovr": 82,
+    "set": "Capped Batters",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Power Hitter"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Manish Pandey",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 79,
+    "bowl": 12,
+    "ovr": 79,
+    "set": "Capped Batters",
+    "tier": "bronze",
+    "tags": [
+      "Veteran",
+      "Gun Fielder"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Mayank Agarwal",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 80,
+    "bowl": 12,
+    "ovr": 80,
+    "set": "Capped Batters",
+    "tier": "bronze",
+    "tags": [
+      "Experienced",
+      "Opener"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "MS Dhoni",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 86,
+    "bowl": 10,
+    "ovr": 86,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Legend",
+      "Finisher"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Phil Salt",
+    "role": "WK",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 90,
+    "bowl": 10,
+    "ovr": 90,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Explosive WK"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Ishan Kishan",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 88,
+    "bowl": 10,
+    "ovr": 88,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Quinton de Kock",
+    "role": "WK",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 87,
+    "bowl": 10,
+    "ovr": 87,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Opener WK",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Jitesh Sharma",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 10,
+    "ovr": 85,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Sharp Gloves"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Dhruv Jurel",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 10,
+    "ovr": 85,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Calm Finisher",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Prabhsimran Singh",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 85,
+    "bowl": 10,
+    "ovr": 85,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Attacking"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Rahmanullah Gurbaz",
+    "role": "WK",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 84,
+    "bowl": 10,
+    "ovr": 84,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Explosive WK",
+      "Opener"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Ryan Rickelton",
+    "role": "WK",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 85,
+    "bowl": 10,
+    "ovr": 85,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Lefty",
+      "Opener WK"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Josh Inglis",
+    "role": "WK",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 10,
+    "ovr": 86,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "360° Striker",
+      "Sharp Gloves"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Finn Allen",
+    "role": "WK",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 10,
+    "ovr": 85,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Six Hitter"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Tim Seifert",
+    "role": "WK",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 83,
+    "bowl": 10,
+    "ovr": 83,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Attacking WK",
+      "Powerplay"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Shai Hope",
+    "role": "WK",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 84,
+    "bowl": 10,
+    "ovr": 84,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Anchor",
+      "Class WK"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Tom Banton",
+    "role": "WK",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 82,
+    "bowl": 10,
+    "ovr": 82,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Scoop Master",
+      "Opener"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Jonny Bairstow",
+    "role": "WK",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 10,
+    "ovr": 85,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Basher",
+      "Veteran"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Abhishek Porel",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 83,
+    "bowl": 10,
+    "ovr": 83,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Lefty",
+      "Impact Batter"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Anuj Rawat",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 78,
+    "bowl": 10,
+    "ovr": 78,
+    "set": "Wicketkeepers",
+    "tier": "bronze",
+    "tags": [
+      "Lefty",
+      "Backup WK"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Kumar Kushagra",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 77,
+    "bowl": 10,
+    "ovr": 77,
+    "set": "Wicketkeepers",
+    "tier": "bronze",
+    "tags": [
+      "Domestic Gem",
+      "Middle Order"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Vishnu Vinod",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 78,
+    "bowl": 10,
+    "ovr": 78,
+    "set": "Wicketkeepers",
+    "tier": "bronze",
+    "tags": [
+      "Power Hitter",
+      "Backup WK"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Robin Minz",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 78,
+    "bowl": 10,
+    "ovr": 78,
+    "set": "Wicketkeepers",
+    "tier": "bronze",
+    "tags": [
+      "Big Hitter",
+      "Uncapped WK"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Donovan Ferreira",
+    "role": "WK",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 75,
+    "bat": 81,
+    "bowl": 35,
+    "ovr": 81,
+    "set": "Wicketkeepers",
+    "tier": "bronze",
+    "tags": [
+      "Finisher",
+      "Utility WK"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Jordan Cox",
+    "role": "WK",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 82,
+    "bowl": 10,
+    "ovr": 82,
+    "set": "Wicketkeepers",
+    "tier": "silver",
+    "tags": [
+      "Middle Overs",
+      "360° Striker"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Ravindra Jadeja",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 84,
+    "bowl": 89,
+    "ovr": 94,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "3D Star",
+      "Gun Fielder"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Axar Patel",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 84,
+    "bowl": 90,
+    "ovr": 95,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "Economical Spin",
+      "Captain"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Ben Stokes",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 89,
+    "bowl": 84,
+    "ovr": 94,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "Big Match",
+      "Clutch AR"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Cameron Green",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 89,
+    "bowl": 82,
+    "ovr": 93,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "Pace AR",
+      "Top Order"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Andre Russell",
+    "role": "AR",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 91,
+    "bowl": 82,
+    "ovr": 95,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "Six Machine",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Glenn Maxwell",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 87,
+    "bowl": 74,
+    "ovr": 90,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "X-Factor",
+      "Spin AR"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Marcus Stoinis",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 86,
+    "bowl": 78,
+    "ovr": 90,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Power Hitter",
+      "Pace AR"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Sam Curran",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 80,
+    "bowl": 85,
+    "ovr": 89,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Pace",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Liam Livingstone",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 87,
+    "bowl": 73,
+    "ovr": 90,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Six Machine",
+      "Dual Spin"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Mitchell Marsh",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 88,
+    "bowl": 76,
+    "ovr": 92,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "Powerplay Basher",
+      "Pace AR"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Rachin Ravindra",
+    "role": "AR",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 72,
+    "ovr": 89,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Class Opener",
+      "Left-Arm Spin"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Glenn Phillips",
+    "role": "AR",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 68,
+    "ovr": 89,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Electric Fielder",
+      "Finisher"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Will Jacks",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 68,
+    "ovr": 89,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Explosive",
+      "Off-Spin"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Marco Jansen",
+    "role": "AR",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 74,
+    "bowl": 87,
+    "ovr": 90,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Swing",
+      "Bounce"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Romario Shepherd",
+    "role": "AR",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 82,
+    "bowl": 79,
+    "ovr": 86,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Heavy Ball"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Jason Holder",
+    "role": "AR",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 74,
+    "bowl": 83,
+    "ovr": 86,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Bounce",
+      "Veteran AR"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Rovman Powell",
+    "role": "AR",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 84,
+    "bowl": 54,
+    "ovr": 85,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Six Machine",
+      "Finisher"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Azmatullah Omarzai",
+    "role": "AR",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 80,
+    "bowl": 82,
+    "ovr": 86,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Swing Bowler",
+      "Clutch AR"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Wanindu Hasaranga",
+    "role": "AR",
+    "country": "Sri Lanka",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 72,
+    "bowl": 89,
+    "ovr": 92,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "Wicket Taker",
+      "Wrist Spin"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Mitchell Santner",
+    "role": "AR",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 74,
+    "bowl": 88,
+    "ovr": 91,
+    "set": "All-Rounders",
+    "tier": "gold",
+    "tags": [
+      "Economical Spin",
+      "Smart"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Moeen Ali",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 80,
+    "bowl": 78,
+    "ovr": 84,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Spin Hitter",
+      "Off-Spin"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Dan Lawrence",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 82,
+    "bowl": 68,
+    "ovr": 85,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Middle Overs",
+      "Slingy Spin"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Venkatesh Iyer",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 87,
+    "bowl": 62,
+    "ovr": 89,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Big Match",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Nitish Kumar Reddy",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 76,
+    "ovr": 89,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Rising Star",
+      "Pace AR"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Riyan Parag",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 86,
+    "bowl": 64,
+    "ovr": 88,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Middle Overs",
+      "X-Factor"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Washington Sundar",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 79,
+    "bowl": 85,
+    "ovr": 89,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Spin",
+      "Economical"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Krunal Pandya",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 78,
+    "bowl": 84,
+    "ovr": 88,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Economical Spin",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Rahul Tewatia",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 62,
+    "ovr": 87,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Ramandeep Singh",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 83,
+    "bowl": 66,
+    "ovr": 85,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Electric Fielder"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Harpreet Brar",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 70,
+    "bowl": 82,
+    "ovr": 85,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Economical Spin",
+      "Left-Arm"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Shardul Thakur",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 68,
+    "bowl": 82,
+    "ovr": 85,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Partnership Breaker",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Deepak Hooda",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 79,
+    "bowl": 62,
+    "ovr": 81,
+    "set": "All-Rounders",
+    "tier": "bronze",
+    "tags": [
+      "Utility AR",
+      "Off-Spin"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Vijay Shankar",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 78,
+    "bowl": 66,
+    "ovr": 80,
+    "set": "All-Rounders",
+    "tier": "bronze",
+    "tags": [
+      "3D Utility",
+      "Middle Order"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Shahbaz Ahmed",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 75,
+    "bowl": 80,
+    "ovr": 84,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Spin",
+      "Lower Order"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Abdul Samad",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 82,
+    "bowl": 48,
+    "ovr": 83,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Six Hitter",
+      "Finisher"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Naman Dhir",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 84,
+    "bowl": 58,
+    "ovr": 86,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Clean Hitter",
+      "Utility AR"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Jacob Bethell",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 84,
+    "bowl": 70,
+    "ovr": 87,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Wonderkid",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Jamie Overton",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 78,
+    "bowl": 81,
+    "ovr": 85,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "Big Hitter"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Tom Curran",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 72,
+    "bowl": 81,
+    "ovr": 84,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Slower Balls",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Cooper Connolly",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 80,
+    "bowl": 72,
+    "ovr": 83,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Rising Star",
+      "Left-Arm Spin"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Aaron Hardie",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 80,
+    "bowl": 76,
+    "ovr": 84,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Pace AR",
+      "Top Order"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Sikandar Raza",
+    "role": "AR",
+    "country": "Zimbabwe",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 82,
+    "bowl": 79,
+    "ovr": 86,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Mystery Spin",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Daryl Mitchell",
+    "role": "AR",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 85,
+    "bowl": 62,
+    "ovr": 87,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Spin Crusher",
+      "Big Match"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Paul Walter",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 76,
+    "bowl": 80,
+    "ovr": 84,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Tall Lefty",
+      "Slower Balls"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "James Coles",
+    "role": "AR",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 79,
+    "bowl": 77,
+    "ovr": 83,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Rising Star",
+      "Spin AR"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Jack Edwards",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 75,
+    "bat": 77,
+    "bowl": 76,
+    "ovr": 81,
+    "set": "All-Rounders",
+    "tier": "bronze",
+    "tags": [
+      "Pace AR",
+      "Tall Seam"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Ben Dwarshuis",
+    "role": "AR",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 70,
+    "bowl": 82,
+    "ovr": 85,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Pace",
+      "Powerplay"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Nathan Smith",
+    "role": "AR",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 75,
+    "bat": 72,
+    "bowl": 81,
+    "ovr": 84,
+    "set": "All-Rounders",
+    "tier": "silver",
+    "tags": [
+      "Seam Bowler",
+      "Lower Order"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Mitchell Starc",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 42,
+    "bowl": 92,
+    "ovr": 93,
+    "set": "Capped Pacers",
+    "tier": "gold",
+    "tags": [
+      "Express Pace",
+      "Big Match"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Trent Boult",
+    "role": "BOWL",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 34,
+    "bowl": 92,
+    "ovr": 92,
+    "set": "Capped Pacers",
+    "tier": "gold",
+    "tags": [
+      "Powerplay Swing",
+      "Left-Arm"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Kagiso Rabada",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 40,
+    "bowl": 91,
+    "ovr": 91,
+    "set": "Capped Pacers",
+    "tier": "gold",
+    "tags": [
+      "Express Pace",
+      "Wicket Taker"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Josh Hazlewood",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 26,
+    "bowl": 92,
+    "ovr": 92,
+    "set": "Capped Pacers",
+    "tier": "gold",
+    "tags": [
+      "Line & Length",
+      "Economical"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Jofra Archer",
+    "role": "BOWL",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 52,
+    "bowl": 91,
+    "ovr": 92,
+    "set": "Capped Pacers",
+    "tier": "gold",
+    "tags": [
+      "Express Pace",
+      "Bouncer"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Mohammed Shami",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 30,
+    "bowl": 90,
+    "ovr": 90,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Seam Master",
+      "Powerplay"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Mohammed Siraj",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 25,
+    "bowl": 89,
+    "ovr": 89,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Swing",
+      "Aggressive"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Bhuvneshwar Kumar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 44,
+    "bowl": 88,
+    "ovr": 89,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Swing King",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Harshal Patel",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 52,
+    "bowl": 87,
+    "ovr": 88,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Slower Balls",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "T Natarajan",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 20,
+    "bowl": 87,
+    "ovr": 87,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Yorker King",
+      "Left-Arm"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Avesh Khan",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 25,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Death Bowler",
+      "Hard Length"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Prasidh Krishna",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 22,
+    "bowl": 87,
+    "ovr": 87,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Hit The Deck",
+      "Bounce"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Khaleel Ahmed",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 22,
+    "bowl": 86,
+    "ovr": 86,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Pace",
+      "Powerplay"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Deepak Chahar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 56,
+    "bowl": 85,
+    "ovr": 87,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Swing",
+      "Handy Bat"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Harshit Rana",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 45,
+    "bowl": 87,
+    "ovr": 88,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "Slower Balls"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Mayank Yadav",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 20,
+    "bowl": 88,
+    "ovr": 88,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "155+ KPH",
+      "Express Pace"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Akash Deep",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 38,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Seam Bowler",
+      "Skiddy"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Mukesh Kumar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 22,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Death Bowler",
+      "Yorkers"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Tushar Deshpande",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 28,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Wicket Taker",
+      "Hard Length"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Yash Dayal",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 24,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Pace",
+      "Clutch"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Sandeep Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 32,
+    "bowl": 86,
+    "ovr": 86,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Yorker King",
+      "Economical"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Mohit Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 28,
+    "bowl": 83,
+    "ovr": 83,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Slower Balls",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Vaibhav Arora",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 25,
+    "bowl": 83,
+    "ovr": 83,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Swing",
+      "Skiddy"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Anrich Nortje",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 28,
+    "bowl": 89,
+    "ovr": 89,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "150+ KPH"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Lockie Ferguson",
+    "role": "BOWL",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 34,
+    "bowl": 87,
+    "ovr": 87,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "Middle Overs"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Gerald Coetzee",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 46,
+    "bowl": 86,
+    "ovr": 87,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Aggressive",
+      "Express Pace"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Nathan Ellis",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 36,
+    "bowl": 87,
+    "ovr": 87,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Slower Balls",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Spencer Johnson",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 28,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Pace",
+      "Express Pace"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Mustafizur Rahman",
+    "role": "BOWL",
+    "country": "Bangladesh",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 24,
+    "bowl": 86,
+    "ovr": 86,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Cutters",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Nahid Rana",
+    "role": "BOWL",
+    "country": "Bangladesh",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 22,
+    "bowl": 86,
+    "ovr": 86,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "150+ KPH"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Sonny Baker",
+    "role": "BOWL",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 30,
+    "bowl": 86,
+    "ovr": 86,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "Rising Star"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Mark Wood",
+    "role": "BOWL",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 200,
+    "bat": 38,
+    "bowl": 89,
+    "ovr": 89,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "155+ KPH",
+      "Express Pace"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Shamar Joseph",
+    "role": "BOWL",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 35,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "Skiddy"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Alzarri Joseph",
+    "role": "BOWL",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 44,
+    "bowl": 84,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Bounce",
+      "Express Pace"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Lungisani Ngidi",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 26,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Slower Balls",
+      "Hit The Deck"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Nuwan Thushara",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 22,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Slinga",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Dushmantha Chameera",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 28,
+    "bowl": 83,
+    "ovr": 83,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Express Pace",
+      "Skiddy"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Kyle Jamieson",
+    "role": "BOWL",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 56,
+    "bowl": 84,
+    "ovr": 86,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Steep Bounce",
+      "Tall Seam"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Xavier Bartlett",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 36,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Swing",
+      "Wicket Taker"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Jacob Duffy",
+    "role": "BOWL",
+    "country": "New Zealand",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 28,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Seam Bowler",
+      "Powerplay"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Richard Gleeson",
+    "role": "BOWL",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 24,
+    "bowl": 82,
+    "ovr": 82,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Hard Length",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Naveen-ul-Haq",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 28,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Slower Balls",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Fazalhaq Farooqi",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 22,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Pace",
+      "Powerplay Swing"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Jaydev Unadkat",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 38,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm",
+      "Cutters"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Ishant Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 24,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Capped Pacers",
+    "tier": "bronze",
+    "tags": [
+      "Veteran",
+      "Powerplay"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Umesh Yadav",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 36,
+    "bowl": 80,
+    "ovr": 80,
+    "set": "Capped Pacers",
+    "tier": "bronze",
+    "tags": [
+      "Powerplay",
+      "Experienced"
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Umran Malik",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 20,
+    "bowl": 82,
+    "ovr": 82,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "155+ KPH",
+      "Raw Pace"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Mahli Beardman",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 75,
+    "bat": 24,
+    "bowl": 82,
+    "ovr": 82,
+    "set": "Capped Pacers",
+    "tier": "silver",
+    "tags": [
+      "Wonderkid",
+      "Express Pace"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Varun Chakaravarthy",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 22,
+    "bowl": 93,
+    "ovr": 93,
+    "set": "Capped Spinners",
+    "tier": "gold",
+    "tags": [
+      "Mystery Spin",
+      "Wicket Taker"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Kuldeep Yadav",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 36,
+    "bowl": 92,
+    "ovr": 92,
+    "set": "Capped Spinners",
+    "tier": "gold",
+    "tags": [
+      "Wrist Spin",
+      "Middle Overs"
+    ]
+  },
+  {
+    "id": 175,
+    "name": "Yuzvendra Chahal",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 200,
+    "bat": 20,
+    "bowl": 91,
+    "ovr": 91,
+    "set": "Capped Spinners",
+    "tier": "gold",
+    "tags": [
+      "Wicket Taker",
+      "Smart Leggie"
+    ]
+  },
+  {
+    "id": 176,
+    "name": "Ravi Bishnoi",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 28,
+    "bowl": 88,
+    "ovr": 88,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Googly Master",
+      "Economical"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Noor Ahmad",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 28,
+    "bowl": 90,
+    "ovr": 90,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Mystery Spin",
+      "Left-Arm Wrist"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Maheesh Theekshana",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 30,
+    "bowl": 86,
+    "ovr": 86,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Mystery Spin",
+      "Powerplay Spin"
+    ]
+  },
+  {
+    "id": 179,
+    "name": "Adam Zampa",
+    "role": "BOWL",
+    "country": "Australia",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 26,
+    "bowl": 88,
+    "ovr": 88,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Wrist Spin",
+      "Middle Overs"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Adil Rashid",
+    "role": "BOWL",
+    "country": "England",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 42,
+    "bowl": 87,
+    "ovr": 88,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Googly Master",
+      "Veteran"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Akeal Hosein",
+    "role": "BOWL",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 150,
+    "bat": 48,
+    "bowl": 86,
+    "ovr": 87,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Spin",
+      "Economical"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "R Sai Kishore",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 42,
+    "bowl": 86,
+    "ovr": 87,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Tall Spinner",
+      "Economical"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "Rahul Chahar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 100,
+    "bat": 34,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Wrist Spin",
+      "Skiddy"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "Suyash Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 20,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Mystery Spin",
+      "Attacking"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "Ravichandran Ashwin",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 150,
+    "bat": 62,
+    "bowl": 85,
+    "ovr": 87,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Tactician",
+      "Carrom Ball"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Allah Ghazanfar",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 30,
+    "bowl": 85,
+    "ovr": 85,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Wonderkid",
+      "Mystery Spin"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Mujeeb Ur Rahman",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 36,
+    "bowl": 84,
+    "ovr": 84,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Spin",
+      "Mystery Spin"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "Keshav Maharaj",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 44,
+    "bowl": 84,
+    "ovr": 85,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Economical Spin",
+      "Left-Arm"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Tabraiz Shamsi",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 24,
+    "bowl": 83,
+    "ovr": 83,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Wrist",
+      "Wicket Taker"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Gudakesh Motie",
+    "role": "BOWL",
+    "country": "West Indies",
+    "is_overseas": true,
+    "base_price": 100,
+    "bat": 42,
+    "bowl": 84,
+    "ovr": 85,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Spin",
+      "Economical"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Mayank Markande",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 28,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Capped Spinners",
+    "tier": "bronze",
+    "tags": [
+      "Wrist Spin",
+      "Googly"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Karn Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 40,
+    "bowl": 80,
+    "ovr": 80,
+    "set": "Capped Spinners",
+    "tier": "bronze",
+    "tags": [
+      "Lucky Charm",
+      "Wrist Spin"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Piyush Chawla",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 42,
+    "bowl": 80,
+    "ovr": 81,
+    "set": "Capped Spinners",
+    "tier": "bronze",
+    "tags": [
+      "Veteran",
+      "Googly"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Manav Suthar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 48,
+    "bowl": 81,
+    "ovr": 82,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Domestic Gem",
+      "Left-Arm Spin"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Manimaran Siddharth",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 22,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Capped Spinners",
+    "tier": "bronze",
+    "tags": [
+      "Powerplay Spin",
+      "Left-Arm"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "Vipraj Nigam",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 75,
+    "bat": 68,
+    "bowl": 83,
+    "ovr": 86,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Domestic Gem",
+      "Wrist Spin"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Zeeshan Ansari",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 28,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Capped Spinners",
+    "tier": "bronze",
+    "tags": [
+      "Wrist Spin",
+      "Rising Star"
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Digvesh Rathi",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 24,
+    "bowl": 82,
+    "ovr": 82,
+    "set": "Capped Spinners",
+    "tier": "silver",
+    "tags": [
+      "Mystery Spin",
+      "Attacking"
+    ]
+  },
+  {
+    "id": 199,
+    "name": "Vignesh Puthur",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 24,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Capped Spinners",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm Wrist",
+      "Rising Star"
+    ]
+  },
+  {
+    "id": 200,
+    "name": "Kumar Kartikeya",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 26,
+    "bowl": 79,
+    "ovr": 79,
+    "set": "Capped Spinners",
+    "tier": "bronze",
+    "tags": [
+      "Dual Spin",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Siddharth Joon",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 83,
+    "bowl": 10,
+    "ovr": 83,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Auction Sensation",
+      "Big Hitter"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Bailapudi Yeswanth",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 78,
+    "bowl": 80,
+    "ovr": 84,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Auction Sensation",
+      "Pace AR"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Uday Saharan",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 81,
+    "bowl": 20,
+    "ovr": 81,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "U19 Captain",
+      "Anchor"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Sameer Rizvi",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 81,
+    "bowl": 35,
+    "ovr": 81,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Spin Crusher",
+      "Six Hitter"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Anshul Kamboj",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 62,
+    "bowl": 82,
+    "ovr": 84,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Powerplay Seam",
+      "Domestic Gem"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Rasikh Dar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 32,
+    "bowl": 83,
+    "ovr": 83,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Death Bowler",
+      "Slower Balls"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Vyshak Vijaykumar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 30,
+    "bowl": 82,
+    "ovr": 82,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Slower Balls",
+      "Hard Length"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "Yash Thakur",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 24,
+    "bowl": 82,
+    "ovr": 82,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Death Bowler",
+      "Wicket Taker"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Simarjeet Singh",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 24,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Express Pace",
+      "Hit The Deck"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "Mukesh Choudhary",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 22,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm Pace",
+      "Powerplay Swing"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Akash Madhwal",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 24,
+    "bowl": 82,
+    "ovr": 82,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Yorker King",
+      "Death Bowler"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "Kartik Tyagi",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 26,
+    "bowl": 81,
+    "ovr": 81,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Express Pace",
+      "Yorkers"
+    ]
+  },
+  {
+    "id": 213,
+    "name": "Chetan Sakariya",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 28,
+    "bowl": 80,
+    "ovr": 80,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm",
+      "Slower Balls"
+    ]
+  },
+  {
+    "id": 214,
+    "name": "Shivam Mavi",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 42,
+    "bowl": 80,
+    "ovr": 81,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Seam Bowler",
+      "Handy Bat"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Kamlesh Nagarkoti",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 36,
+    "bowl": 78,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Express Pace",
+      "Gun Fielder"
+    ]
+  },
+  {
+    "id": 216,
+    "name": "Raj Limbani",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 26,
+    "bowl": 79,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "U19 Star",
+      "Swing Bowler"
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Suryansh Shedge",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 80,
+    "bowl": 74,
+    "ovr": 83,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Finisher",
+      "Pace AR"
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Musheer Khan",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 80,
+    "bowl": 70,
+    "ovr": 83,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Domestic Gem",
+      "All-Phase"
+    ]
+  },
+  {
+    "id": 219,
+    "name": "Nishant Sindhu",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 76,
+    "bowl": 76,
+    "ovr": 80,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm Spin",
+      "Middle Order"
+    ]
+  },
+  {
+    "id": 220,
+    "name": "Arshad Khan",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 68,
+    "bowl": 79,
+    "ovr": 82,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Left-Arm Pace",
+      "Power Hitter"
+    ]
+  },
+  {
+    "id": 221,
+    "name": "Anukul Roy",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 70,
+    "bowl": 79,
+    "ovr": 82,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Gun Fielder",
+      "Left-Arm Spin"
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Lalit Yadav",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 74,
+    "bowl": 73,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Utility AR",
+      "Off-Spin"
+    ]
+  },
+  {
+    "id": 223,
+    "name": "Mahipal Lomror",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 80,
+    "bowl": 58,
+    "ovr": 82,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Spin Crusher",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 224,
+    "name": "Suyash Prabhudessai",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 77,
+    "bowl": 18,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "360° Striker",
+      "Gun Fielder"
+    ]
+  },
+  {
+    "id": 225,
+    "name": "Abhinav Manohar",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 50,
+    "bat": 81,
+    "bowl": 14,
+    "ovr": 81,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Finisher",
+      "Six Hitter"
+    ]
+  },
+  {
+    "id": 226,
+    "name": "Atharva Taide",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 79,
+    "bowl": 24,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Lefty",
+      "Opener"
+    ]
+  },
+  {
+    "id": 227,
+    "name": "Shubham Dubey",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 79,
+    "bowl": 14,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Finisher",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 228,
+    "name": "Swastik Chikara",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 78,
+    "bowl": 16,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Big Hitter",
+      "Opener"
+    ]
+  },
+  {
+    "id": 229,
+    "name": "Shaik Rasheed",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 77,
+    "bowl": 18,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Class Batter",
+      "Anchor"
+    ]
+  },
+  {
+    "id": 230,
+    "name": "Andre Siddarth",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 77,
+    "bowl": 18,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Domestic Gem",
+      "Middle Order"
+    ]
+  },
+  {
+    "id": 231,
+    "name": "Harnoor Pannu",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 76,
+    "bowl": 15,
+    "ovr": 76,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Top Order",
+      "Lefty"
+    ]
+  },
+  {
+    "id": 232,
+    "name": "Pukhraj Mann",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 76,
+    "bowl": 15,
+    "ovr": 76,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Domestic Gem",
+      "Top Order"
+    ]
+  },
+  {
+    "id": 233,
+    "name": "Ashwin Hebbar",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 77,
+    "bowl": 25,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Domestic Star",
+      "Opener"
+    ]
+  },
+  {
+    "id": 234,
+    "name": "Yash Rathod",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 78,
+    "bowl": 20,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Lefty",
+      "Domestic Gem"
+    ]
+  },
+  {
+    "id": 235,
+    "name": "Samant Jakhar",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 76,
+    "bowl": 74,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Domestic Gem",
+      "Power AR"
+    ]
+  },
+  {
+    "id": 236,
+    "name": "Prashant Veer",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 75,
+    "bowl": 74,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm Spin",
+      "Utility"
+    ]
+  },
+  {
+    "id": 237,
+    "name": "Daksh Kamra",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 76,
+    "bowl": 18,
+    "ovr": 76,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Power Hitter",
+      "Uncapped"
+    ]
+  },
+  {
+    "id": 238,
+    "name": "Sukhdeep Singh Bajwa",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 75,
+    "bowl": 73,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Domestic Gem",
+      "Utility"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "Auqib Dar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 32,
+    "bowl": 79,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Swing Bowler",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 240,
+    "name": "Gurjapneet Singh",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 22,
+    "bowl": 80,
+    "ovr": 80,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Tall Lefty",
+      "Bounce"
+    ]
+  },
+  {
+    "id": 241,
+    "name": "Gurnoor Brar",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 24,
+    "bowl": 79,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Express Pace",
+      "Tall Seam"
+    ]
+  },
+  {
+    "id": 242,
+    "name": "Yudhvir Singh Charak",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 38,
+    "bowl": 79,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Express Pace",
+      "Powerplay"
+    ]
+  },
+  {
+    "id": 243,
+    "name": "Ashok Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 20,
+    "bowl": 79,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Raw Pace",
+      "145+ KPH"
+    ]
+  },
+  {
+    "id": 244,
+    "name": "Saurabh Dubey",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 22,
+    "bowl": 78,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm Pace",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 245,
+    "name": "Prashant Solanki",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 24,
+    "bowl": 78,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Wrist Spin",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 246,
+    "name": "Vicky Ostwal",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 58,
+    "bowl": 78,
+    "ovr": 80,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm Spin",
+      "Economical"
+    ]
+  },
+  {
+    "id": 247,
+    "name": "Abhinandan Singh",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 22,
+    "bowl": 77,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Seam Bowler",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 248,
+    "name": "Kanishk Chouhan",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 72,
+    "bowl": 72,
+    "ovr": 75,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Utility AR",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 249,
+    "name": "Manvanth Kumar L",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 68,
+    "bowl": 76,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Pace AR",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 250,
+    "name": "Tejasvi Dahiya",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 77,
+    "bowl": 10,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Clean Hitter",
+      "Uncapped WK"
+    ]
+  },
+  {
+    "id": 251,
+    "name": "Kartik Sharma",
+    "role": "WK",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 77,
+    "bowl": 10,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Finisher",
+      "Uncapped WK"
+    ]
+  },
+  {
+    "id": 252,
+    "name": "Nikhil Chaudhary",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 77,
+    "bowl": 72,
+    "ovr": 80,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Big Hitter",
+      "Leg-Spin"
+    ]
+  },
+  {
+    "id": 253,
+    "name": "Aman Khan",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 76,
+    "bowl": 68,
+    "ovr": 79,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Power Hitter",
+      "Pace AR"
+    ]
+  },
+  {
+    "id": 254,
+    "name": "Onkar Tarmale",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 75,
+    "bowl": 16,
+    "ovr": 75,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Domestic Gem",
+      "Uncapped"
+    ]
+  },
+  {
+    "id": 255,
+    "name": "Sairaj Patil",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 74,
+    "bowl": 72,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Finisher",
+      "Pace AR"
+    ]
+  },
+  {
+    "id": 256,
+    "name": "Jhathavedh Subramanyan",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 24,
+    "bowl": 78,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Wrist Spin",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 257,
+    "name": "Kartik Chadha",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 22,
+    "bowl": 77,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Seam Bowler",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 258,
+    "name": "Abhilash Shetty",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 22,
+    "bowl": 78,
+    "ovr": 78,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Left-Arm Pace",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 259,
+    "name": "Vikalp Tiwari",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 24,
+    "bowl": 77,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Express Pace",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 260,
+    "name": "Ravi Singh",
+    "role": "BAT",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 76,
+    "bowl": 15,
+    "ovr": 76,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Big Hitter",
+      "Uncapped"
+    ]
+  },
+  {
+    "id": 261,
+    "name": "Madhav Tiwari",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 72,
+    "bowl": 73,
+    "ovr": 76,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Pace AR",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 262,
+    "name": "Tripurana Vijay",
+    "role": "AR",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 72,
+    "bowl": 74,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Off-Spin",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 263,
+    "name": "Rohan Rana",
+    "role": "BOWL",
+    "country": "India",
+    "is_overseas": false,
+    "base_price": 30,
+    "bat": 26,
+    "bowl": 77,
+    "ovr": 77,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Seam Bowler",
+      "Domestic"
+    ]
+  },
+  {
+    "id": 264,
+    "name": "JJ Basson",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 50,
+    "bat": 30,
+    "bowl": 80,
+    "ovr": 80,
+    "set": "Uncapped Gems",
+    "tier": "bronze",
+    "tags": [
+      "Express Pace",
+      "Rising Star"
+    ]
+  },
+  {
+    "id": 265,
+    "name": "Kwena Maphaka",
+    "role": "BOWL",
+    "country": "South Africa",
+    "is_overseas": true,
+    "base_price": 75,
+    "bat": 24,
+    "bowl": 83,
+    "ovr": 83,
+    "set": "Uncapped Gems",
+    "tier": "silver",
+    "tags": [
+      "Wonderkid",
+      "Left-Arm Pace"
+    ]
+  }
+]
