@@ -53,6 +53,19 @@ button{cursor:pointer;border:none;background:none;}
   border-radius:16px;
   box-shadow:0 12px 32px rgba(0,0,0,0.48);
 }
+.conn-pill{
+  display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;
+  font-size:9px;font-weight:900;letter-spacing:0.35px;border:1px solid rgba(255,255,255,0.16);
+  background:rgba(15,23,42,0.85);color:#cbd5e1;white-space:nowrap;
+}
+.conn-pill .cdot{width:7px;height:7px;border-radius:50%;background:#94a3b8;flex-shrink:0;}
+.conn-pill.live{border-color:rgba(34,197,94,0.55);color:#86efac;}
+.conn-pill.live .cdot{background:#22c55e;box-shadow:0 0 8px rgba(34,197,94,0.8);}
+.conn-pill.reconnecting{border-color:rgba(245,158,11,0.65);color:#fde68a;}
+.conn-pill.reconnecting .cdot{background:#f59e0b;box-shadow:0 0 8px rgba(245,158,11,0.8);animation:connPulse 0.9s infinite alternate;}
+.conn-pill.offline{border-color:rgba(239,68,68,0.6);color:#fca5a5;}
+.conn-pill.offline .cdot{background:#ef4444;box-shadow:0 0 8px rgba(239,68,68,0.7);}
+@keyframes connPulse{from{opacity:0.45;}to{opacity:1;}}
 .pill{
   display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;
   font-size:10px;font-weight:800;letter-spacing:0.3px;
@@ -727,7 +740,7 @@ button{cursor:pointer;border:none;background:none;}
   <div class="wrap">
     <div style="text-align:center;padding:14px 0 18px;">
       <div class="pill" style="margin-bottom:8px;border-color:rgba(245,158,11,0.48);color:#fde68a;">
-        🏏 IPL 2027 • 3D BALLROOM EDITION (v4)
+        🏏 IPL 2027 • 3D BALLROOM EDITION (v5)
       </div>
       <h1 style="font-size:28px;font-weight:900;letter-spacing:-0.6px;line-height:1.1;">
         <span class="gold-text">MEGA AUCTION</span> ARENA
@@ -811,7 +824,7 @@ button{cursor:pointer;border:none;background:none;}
     <div id="online-invite-bar" class="card hidden" style="padding:12px;margin-bottom:12px;border-color:rgba(245,158,11,0.45);">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
         <div>
-          <div style="font-size:10px;color:var(--muted);font-weight:700;">ROOM CODE (<span id="online-count-lbl">1</span> ONLINE)</div>
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:2px;"><span style="font-size:10px;color:var(--muted);font-weight:700;">ROOM CODE (<span id="online-count-lbl">1</span> ONLINE)</span><span id="lobby-conn-pill" class="conn-pill"><span class="cdot"></span><span id="lobby-conn-txt">CONNECTING</span></span></div>
           <div id="lobby-code-big" style="font-size:24px;font-weight:900;letter-spacing:4px;color:#fde68a;">----</div>
         </div>
         <div style="display:flex;gap:6px;">
@@ -943,6 +956,7 @@ button{cursor:pointer;border:none;background:none;}
     <div class="hud-group">
       <button class="hud-btn" onclick="confirmLeaveAuction()">✕</button>
       <span id="br-room-tag" class="pill" style="border-color:rgba(245,158,11,0.5);color:#fde68a;">SOLO 3D</span>
+      <span id="br-conn-pill" class="conn-pill hidden"><span class="cdot"></span><span id="br-conn-txt">LIVE</span></span>
       <span id="br-lot-tag" class="pill">0 Sold</span>
     </div>
     <div class="hud-group">
@@ -1251,7 +1265,12 @@ let tabletTab = "squad"; // "squad" | "scout" | "feed"
 let blueprintMode = false;
 let ws = null;
 let wsPingTimer = null;
+let wsReconnectTimer = null;
+let wsReconnectAttempts = 0;
+let wsManualClose = false;
 let onlineRoomCode = null;
+let onlinePlayerName = "";
+let connStatus = "offline"; // "live" | "reconnecting" | "offline"
 let opts = { sfx:true, voice:false, haptic:true };
 let lastEventTs = 0;
 let lastLeader = null;
@@ -1695,19 +1714,78 @@ async function joinOnlineRoom(){
     onlineRoomCode = code; connectWS(code, pname);
   }catch(e){ showToast("Could not connect to server"); }
 }
-function connectWS(code, pname){
+function setConnStatus(status, label){
+  connStatus = status;
+  const txt = label || (status === "live" ? "LIVE" : (status === "reconnecting" ? "RECONNECTING..." : "OFFLINE"));
+  [["lobby-conn-pill","lobby-conn-txt"],["br-conn-pill","br-conn-txt"]].forEach(([pid, tid])=>{
+    const p = el(pid), t = el(tid);
+    if(!p || !t) return;
+    p.classList.remove("live","reconnecting","offline");
+    p.classList.add(status);
+    t.textContent = txt;
+    if(pid === "br-conn-pill") p.classList.toggle("hidden", appMode !== "online");
+  });
+}
+
+function sendWS(payload, actionLabel="action"){
+  if(ws && ws.readyState === 1){
+    ws.send(JSON.stringify(payload));
+    return true;
+  }
+  showToast(`Reconnecting to server — tap ${actionLabel} again in 2s`);
+  if(appMode === "online" && onlineRoomCode && !wsManualClose){
+    connectWS(onlineRoomCode, onlinePlayerName || localStorage.getItem("ipl_pname") || "Player", true);
+  }
+  return false;
+}
+
+function scheduleWSReconnect(){
+  if(wsManualClose || appMode !== "online" || !onlineRoomCode) return;
+  clearTimeout(wsReconnectTimer);
+  const delay = Math.min(8000, 1000 + wsReconnectAttempts * 900);
+  wsReconnectAttempts++;
+  setConnStatus("reconnecting", wsReconnectAttempts > 1 ? `RETRY ${wsReconnectAttempts}...` : "RECONNECTING...");
+  wsReconnectTimer = setTimeout(()=>{
+    if(!wsManualClose && appMode === "online" && onlineRoomCode){
+      connectWS(onlineRoomCode, onlinePlayerName || localStorage.getItem("ipl_pname") || "Player", true);
+    }
+  }, delay);
+}
+
+function connectWS(code, pname, isRetry=false){
   appMode = "online";
-  if(ws) try{ ws.close(); }catch(e){}
+  onlineRoomCode = code;
+  onlinePlayerName = pname || onlinePlayerName || "Player";
+  wsManualClose = false;
+  clearTimeout(wsReconnectTimer);
+  clearInterval(wsPingTimer);
+  if(ws){
+    try{ ws.onclose = null; ws.onerror = null; ws.close(); }catch(e){}
+    ws = null;
+  }
+  setConnStatus("reconnecting", isRetry ? "RECONNECTING..." : "CONNECTING...");
   const proto = location.protocol === "https:" ? "wss" : "ws";
   ws = new WebSocket(`${proto}://${location.host}/ws/${code}/${myClientId}`);
   ws.onopen = () => {
-    ws.send(JSON.stringify({action:"hello", name:pname}));
-    clearInterval(wsPingTimer);
-    wsPingTimer = setInterval(()=>{ if(ws && ws.readyState===1) ws.send(JSON.stringify({action:"ping"})); }, 24000);
+    wsReconnectAttempts = 0;
+    setConnStatus("live", "LIVE");
+    ws.send(JSON.stringify({action:"hello", name:onlinePlayerName}));
+    if(isRetry) showToast(`Reconnected to ROOM ${code}!`);
+    wsPingTimer = setInterval(()=>{
+      if(ws && ws.readyState === 1) ws.send(JSON.stringify({action:"ping"}));
+    }, 24000);
   };
   ws.onmessage = (ev) => {
     const msg = JSON.parse(ev.data);
-    if(msg.type === "error" || msg.type === "toast"){ showToast(msg.message); return; }
+    if(msg.type === "error"){
+      showToast(msg.message);
+      if(String(msg.message||"").toLowerCase().includes("not found")){
+        wsManualClose = true;
+        setConnStatus("offline", "ROOM EXPIRED");
+      }
+      return;
+    }
+    if(msg.type === "toast"){ showToast(msg.message); return; }
     if(msg.type === "taunt"){ showFloatingTaunt(msg.team_code, msg.emoji, msg.label, msg.color); return; }
     if(msg.type === "pool"){
       poolCache = msg.players || [];
@@ -1721,11 +1799,33 @@ function connectWS(code, pname){
     }
     if(msg.type === "state") applyOnlineState(msg.data);
   };
+  ws.onerror = () => {
+    if(!wsManualClose) setConnStatus("reconnecting", "SIGNAL LOST");
+  };
   ws.onclose = () => {
     clearInterval(wsPingTimer);
-    if(appMode === "online") showToast("Disconnected — refresh or rejoin room");
+    if(wsManualClose || appMode !== "online"){
+      setConnStatus("offline", "OFFLINE");
+      return;
+    }
+    scheduleWSReconnect();
   };
 }
+
+document.addEventListener("visibilitychange", ()=>{
+  if(document.visibilityState === "visible" && appMode === "online" && onlineRoomCode && !wsManualClose){
+    if(!ws || ws.readyState !== 1){
+      wsReconnectAttempts = 0;
+      connectWS(onlineRoomCode, onlinePlayerName || localStorage.getItem("ipl_pname") || "Player", true);
+    }
+  }
+});
+window.addEventListener("online", ()=>{
+  if(appMode === "online" && onlineRoomCode && !wsManualClose && (!ws || ws.readyState !== 1)){
+    wsReconnectAttempts = 0;
+    connectWS(onlineRoomCode, onlinePlayerName || localStorage.getItem("ipl_pname") || "Player", true);
+  }
+});
 function applyOnlineState(s){
   state = s; isHost = (s.host_client_id === myClientId);
   const mine = s.teams.find(t=>t.owner_id === myClientId);
@@ -1750,18 +1850,18 @@ function applyOnlineState(s){
   }
 }
 function pushOnlineSettings(){
-  if(appMode !== "online" || !isHost || !ws || ws.readyState !== 1) return;
-  ws.send(JSON.stringify({
+  if(appMode !== "online" || !isHost) return;
+  sendWS({
     action:"update_settings",
     settings:{
       rule_mode:setup.rule_mode, squad_preset:setup.squad_preset, purse:setup.purse,
       max_os:setup.max_os, timer_sec:setup.timer_sec, increment_mode:setup.increment_mode,
       fill_bots:setup.fill_bots, selected_ids:setup.selected_ids
     }
-  }));
+  }, "Settings");
 }
-function claimOnlineTeam(fid){ if(ws && ws.readyState===1) ws.send(JSON.stringify({action:"claim_team", team_id:fid})); }
-function toggleOnlineBot(fid, val){ if(ws && ws.readyState===1) ws.send(JSON.stringify({action:"update_team", team_id:fid, is_bot:val})); }
+function claimOnlineTeam(fid){ sendWS({action:"claim_team", team_id:fid}, "Claim"); }
+function toggleOnlineBot(fid, val){ sendWS({action:"update_team", team_id:fid, is_bot:val}, "Bot toggle"); }
 function copyInviteLink(){
   const url = `${location.origin}/?room=${onlineRoomCode}`;
   navigator.clipboard.writeText(url).then(()=>showToast("Invite link copied!")).catch(()=>showToast(url));
@@ -2109,7 +2209,7 @@ function resumeSavedOffline(){
 }
 function launchAuction(){
   if(appMode === "online"){
-    if(ws && ws.readyState === 1) ws.send(JSON.stringify({action:"start_auction", fill_bots:!!setup.fill_bots}));
+    sendWS({action:"start_auction", fill_bots:!!setup.fill_bots}, "Start");
     return;
   }
   const chosenTeams = setup.selected_ids.map((fid, idx)=>{
@@ -2282,6 +2382,7 @@ function renderBallroomPOV(){
   document.documentElement.style.setProperty("--team-glow", myT.color + "88");
   el("screen-ballroom").classList.toggle("war-mode", !!s.is_bidding_war);
   el("br-room-tag").textContent = appMode==="online" ? `ROOM ${s.code}` : "SOLO 3D";
+  if(el("br-conn-pill")) el("br-conn-pill").classList.toggle("hidden", appMode!=="online");
   el("br-lot-tag").textContent = `Sold ${s.sold_count} • Left ${s.pending_count}`;
   el("btn-host-gear").classList.toggle("hidden", !isHost);
   el("br-seat-swap").classList.toggle("hidden", appMode !== "solo");
@@ -2590,7 +2691,7 @@ function closeTTRotSquad(){
 function triggerBid(tid){
   if(!state || state.status !== "live") return;
   if(appMode === "online"){
-    if(ws && ws.readyState === 1) ws.send(JSON.stringify({action:"bid", team_id:tid}));
+    sendWS({action:"bid", team_id:tid}, "Bid");
   }else if(localEngine){
     const [ok, err] = localEngine.placeBid(tid);
     if(!ok) showToast(err);
@@ -2600,22 +2701,22 @@ function triggerBid(tid){
 function triggerPass(tid){
   if(!state || state.status !== "live") return;
   if(appMode === "online"){
-    if(ws && ws.readyState === 1) ws.send(JSON.stringify({action:"pass", team_id:tid}));
+    sendWS({action:"pass", team_id:tid}, "Pass");
   }else if(localEngine){
     localEngine.passTeam(tid); state = localEngine.serialize(); handleStateEvents(state); renderActiveAuction();
   }
 }
 function sendTaunt(emoji, label){
   const t = state?.teams.find(x=>x.id===myTeamId);
-  if(appMode === "online" && ws && ws.readyState === 1){
-    ws.send(JSON.stringify({action:"taunt", team_id:myTeamId, emoji, label}));
+  if(appMode === "online"){
+    sendWS({action:"taunt", team_id:myTeamId, emoji, label}, "Taunt");
   }else{ showFloatingTaunt(t?t.code:"YOU", emoji, label, t?t.color:"#fbbf24"); }
   haptic(15);
 }
 function hostAction(act, extra={}){
   if(!isHost) return;
-  if(appMode === "online" && ws && ws.readyState === 1){
-    ws.send(JSON.stringify({action:"host_" + act, ...extra})); return;
+  if(appMode === "online"){
+    sendWS({action:"host_" + act, ...extra}, act.replace("_"," ")); return;
   }
   if(!localEngine) return;
   const wasComplete = (localEngine.status === "complete");
@@ -2666,7 +2767,7 @@ function openHostDrawer(){
 }
 function openPoolPicker(){
   openDrawerKind = {type:"pool"}; poolSearch = "";
-  if(appMode === "online" && ws && ws.readyState === 1){ poolCache = []; ws.send(JSON.stringify({action:"host_get_pool"})); }
+  if(appMode === "online"){ poolCache = []; sendWS({action:"host_get_pool"}, "Pool"); }
   else if(localEngine) poolCache = localEngine.compactPool();
   refreshOpenDrawer();
 }
@@ -2864,8 +2965,11 @@ function downloadCricket26CSV(){
 }
 function confirmLeaveAuction(){ if(confirm("Leave the live auction and return to Home?")) leaveToHome(); }
 function leaveToHome(){
+  wsManualClose = true;
+  clearTimeout(wsReconnectTimer);
   clearInterval(localTickInterval); clearInterval(wsPingTimer);
-  if(ws){ try{ ws.close(); }catch(e){} ws = null; }
+  if(ws){ try{ ws.onclose = null; ws.close(); }catch(e){} ws = null; }
+  setConnStatus("offline", "OFFLINE");
   closeDrawer(); el("tt-rot-modal").classList.add("hidden");
   appMode = "home"; checkSavedOfflineBanner(); showScreen("screen-home");
 }
