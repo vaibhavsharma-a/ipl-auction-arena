@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ipl-auction-arena-v4';
+const CACHE_NAME = 'ipl-auction-arena-v5';
 const ASSETS = ['/', '/manifest.json', '/icon.svg', '/players.json'];
 
 self.addEventListener('install', (e) => {
